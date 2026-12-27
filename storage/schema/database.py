@@ -14,9 +14,10 @@ async def init_db():
             CREATE TABLE IF NOT EXISTS companies(
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 user_id INTEGER NOT NULL,
-                company TEXT NOT NULL COLLATE NOCASE,
+                company TEXT NOT NULL,
+                company_norm TEXT NOT NULL,
                 created_at TEXT NOT NULL DEFAULT (datetime('now')),
-                UNIQUE(user_id, company),
+                UNIQUE(user_id, company_norm),
                 FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
             );
             CREATE TABLE IF NOT EXISTS contracts(
