@@ -10,4 +10,4 @@ async def get_company(user_id, contract_id):
             """,
             (contract_id, user_id)
         )
-        return cursor.fetchone()
+        return await cursor.fetchone()
