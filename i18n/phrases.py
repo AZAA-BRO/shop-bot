@@ -7,6 +7,7 @@ phrases = {
         "reports": "📊 Отчёты",
         "charts": "📈 Графики",
         "language": "🌐 Язык",
+        "greeting": "<b>Здравствуйте {name}!</b>"
     },
     "en": {
         "companies": "🏢 Companies",
@@ -16,6 +17,7 @@ phrases = {
         "reports": "📊 Reports",
         "charts": "📈 Charts",
         "language": "🌐 Language",
+        "greeting": "<b>Hi! {name}!</b>"
     },
 }
 

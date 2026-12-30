@@ -4,8 +4,9 @@ from utils.config import bot, dp
 from utils.logging_config import setup_logger
 import asyncio
 from storage.schema.database import init_db
+import handlers.start as start
 setup_logger()
-dp.include_routers()
+dp.include_routers(start.router)
 
 async def main():
     await init_db()
