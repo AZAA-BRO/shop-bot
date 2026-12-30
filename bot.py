@@ -6,8 +6,9 @@ import asyncio
 from storage.schema.database import init_db
 import handlers.start as start
 import handlers.language.entry as entry
+import handlers.language.finish as finish
 setup_logger()
-dp.include_routers(start.router, entry.router)
+dp.include_routers(start.router, entry.router, finish.router)
 
 async def main():
     await init_db()
