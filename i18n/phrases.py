@@ -10,7 +10,12 @@ phrases = {
         "greeting": "<b>Здравствуйте {name}!</b>",
         "choice": "<b>Выберите язык:</b>",
         "confirmation": "Язык сохранён!",
-        "menu_updated": "Меню обновлён!"
+        "menu_updated": "Меню обновлён!",
+        "cancel": "Отмена",
+        "ask_company": "<b>Как называется компания?</b>",
+        "company_added": "<b>Компания добавлена!</b>",
+        "company_exists": "<i>Компания с таким названием уже существует!</i>",
+        "cancelled": "Отменено"
     },
     "en": {
         "companies": "🏢 Companies",
@@ -23,7 +28,12 @@ phrases = {
         "greeting": "<b>Hi! {name}!</b>",
         "choice": "<b>Choose the language:</b>",
         "confirmation": "Language saved!",
-        "menu_updated": "Menu updated!"
+        "menu_updated": "Menu updated!",
+        "cancel": "Cancel",
+        "ask_company": "<b>What's the name of the company?</b>",
+        "company_added": "<b>Company added!</b>",
+        "company_exists": "<i>Company name exists!</i>",
+        "cancelled": "Cancelled"
     },
 }
 
