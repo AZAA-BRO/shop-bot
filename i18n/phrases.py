@@ -13,7 +13,7 @@ phrases = {
         "menu_updated": "Меню обновлён!",
         "cancel": "Отмена",
         "ask_company": "<b>Как называется компания?</b>",
-        "company_added": "<b>Компания добавлена!</b>",
+        "company_added": "<b>Компания добавлена: {name}</b>",
         "company_exists": "<i>Компания с таким названием уже существует!</i>",
         "cancelled": "Отменено"
     },
@@ -31,7 +31,7 @@ phrases = {
         "menu_updated": "Menu updated!",
         "cancel": "Cancel",
         "ask_company": "<b>What's the name of the company?</b>",
-        "company_added": "<b>Company added!</b>",
+        "company_added": "<b>Company added {name}</b>",
         "company_exists": "<i>Company name exists!</i>",
         "cancelled": "Cancelled"
     },
