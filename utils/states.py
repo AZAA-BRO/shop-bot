@@ -1,4 +1,4 @@
 from aiogram.fsm.state import StatesGroup, State
 
-class CategoryState(StatesGroup):
-    awaiting_category = State()
+class CompanyState(StatesGroup):
+    awaiting_company = State()
