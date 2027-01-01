@@ -7,8 +7,8 @@ language_kb = InlineKeyboardMarkup(inline_keyboard=[
      InlineKeyboardButton(text="Русский 🇷🇺", callback_data=LanguageCB(lang="ru").pack())]
 ])
 
-def cancel(lang):
+def cancel(lang, company_id):
     cancel_kb = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text=get_phrase(lang, "cancel"), callback_data=CancellationCB(cancel="back").pack())]
+        [InlineKeyboardButton(text=get_phrase(lang, "cancel"), callback_data=CancellationCB(action="back", company_id=company_id).pack())]
     ])
     return cancel_kb
