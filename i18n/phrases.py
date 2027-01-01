@@ -15,6 +15,7 @@ phrases = {
         "ask_company": "<b>Как называется компания?</b>",
         "company_added": "<b>Компания добавлена: {name}</b>",
         "company_exists": "<i>Компания с таким названием уже существует!</i>",
+        "company_invalid": "<i>Название компании пустое или слишком длинное</i>",
         "cancelled": "Отменено"
     },
     "en": {
@@ -31,8 +32,9 @@ phrases = {
         "menu_updated": "Menu updated!",
         "cancel": "Cancel",
         "ask_company": "<b>What's the name of the company?</b>",
-        "company_added": "<b>Company added {name}</b>",
+        "company_added": "<b>Company added: {name}</b>",
         "company_exists": "<i>Company name exists!</i>",
+        "company_invalid": "<i>Company name is either blank or too long</i>",
         "cancelled": "Cancelled"
     },
 }
