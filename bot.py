@@ -8,8 +8,9 @@ import handlers.start as start
 import handlers.language.entry as entry
 import handlers.language.finish as finish
 import handlers.adding_company.adding as adding
+import handlers.adding_company.save_or_cancel as soc
 setup_logger()
-dp.include_routers(start.router, entry.router, finish.router, adding.router)
+dp.include_routers(start.router, entry.router, finish.router, adding.router, soc.router)
 
 async def main():
     await init_db()
