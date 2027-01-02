@@ -35,4 +35,3 @@ async def process_company(message: types.Message, state: FSMContext):
         get_phrase(lang, "company_added").format(name=escape(prompt)),
         chat_id=chat_id, message_id=msg_id,
         reply_markup=cancel(lang, company_id))
-    await state.clear()
